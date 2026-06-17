@@ -15,8 +15,8 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --background: #0f172a;
-  --foreground: #f1f5f9;
+  --background: #09090b;
+  --foreground: #f0f0f5;
 }
 
 body {
@@ -32,9 +32,7 @@ body {
 }
 
 :root[data-theme="dark"] body {
-  background:
-    linear-gradient(180deg, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.98)),
-    var(--background);
+  background: var(--background);
 }
 
 button,
